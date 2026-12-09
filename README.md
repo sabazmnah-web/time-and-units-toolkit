@@ -51,22 +51,22 @@ Each layer owns exactly one concern — no duplication, no reinventing wheels:
 ## Architecture
 
 ┌──────────────────────────────────────────────────────────────┐
-│ Browser (TypeScript + Vite, port 5173)                       │
-│ • Converter forms • Stopwatch/timer UI • Alarm list          │
+│ Browser (TypeScript + Vite, port 5173) │
+│ • Converter forms • Stopwatch/timer UI • Alarm list │
 └───────────────────────────────┬──────────────────────────────┘
 │ REST + WebSocket (proxied by Vite)
 ▼
 ┌──────────────────────────────────────────────────────────────┐
-│ Python API (FastAPI + uvicorn, port 8000)                    │
-│ • /convert/* • /stopwatch/* • /timer/*                       │
-│ • /clock • /alarm/* • /ws (500 ms tick)                      │
+│ Python API (FastAPI + uvicorn, port 8000) │
+│ • /convert/* • /stopwatch/* • /timer/* │
+│ • /clock • /alarm/* • /ws (500 ms tick) │
 └───────────────────────────────┬──────────────────────────────┘
 │ pybind11 extension module _core
 ▼
 ┌──────────────────────────────────────────────────────────────┐
-│ C++ Core (shared library, compiled to _core.so / .pyd)       │
-│ • Conversion tables • Stopwatch • CountdownTimer             │
-│ • ISO-8601 time formatting                                   │
+│ C++ Core (shared library, compiled to _core.so / .pyd) │
+│ • Conversion tables • Stopwatch • CountdownTimer │
+│ • ISO-8601 time formatting │
 └──────────────────────────────────────────────────────────────┘
 
 
