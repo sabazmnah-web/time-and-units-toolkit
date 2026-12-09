@@ -1,0 +1,53 @@
+<!doctype html>
+<html>
+<head><meta charset="UTF-8"><title>Time & Unit Toolkit</title></head>
+<body>
+  <h1>Time & Unit Toolkit</h1>
+  <section id="clock">—</section>
+  <section>
+    <h2>Temperature Converter</h2>
+    <input id="tc-val" type="number" value="0">
+    <select id="tc-from"><option>C</option><option>F</option><option>K</option></select> →
+    <select id="tc-to"><option>F</option><option>C</option><option>K</option></select>
+    <button id="tc-go">Convert</button>
+    <span id="tc-out"></span>
+  </section>
+  <section>
+    <h2>Unit Converter</h2>
+    <input id="uc-val" type="number" value="1">
+    <select id="uc-kind">
+      <option value="length">Length</option>
+      <option value="weight">Weight</option>
+      <option value="area">Area</option>
+      <option value="volume">Volume</option>
+    </select>
+    <input id="uc-from" value="m" size="4"> →
+    <input id="uc-to" value="ft" size="4">
+    <button id="uc-go">Convert</button>
+    <span id="uc-out"></span>
+  </section>
+  <section>
+    <h2>Stopwatch</h2>
+    <span id="sw-display">0.000</span>
+    <button id="sw-start">Start</button>
+    <button id="sw-stop">Stop</button>
+    <button id="sw-reset">Reset</button>
+  </section>
+  <section>
+    <h2>Countdown Timer</h2>
+    <input id="ti-secs" type="number" value="30" min="1">
+    <span id="ti-display">—</span>
+    <button id="ti-start">Start</button>
+    <button id="ti-pause">Pause</button>
+    <button id="ti-reset">Reset</button>
+  </section>
+  <section>
+    <h2>Alarm Clock</h2>
+    <input id="al-when" type="datetime-local">
+    <input id="al-label" placeholder="label">
+    <button id="al-add">Add</button>
+    <ul id="al-list"></ul>
+  </section>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
