@@ -243,12 +243,6 @@ The extension becomes `.pyd` instead of `.so`.
 
 ---
 
-## 📄 License
-
-MIT — do what you like, attribution appreciated.
-
----
-
 ## 🙏 Credits
 
 Built as a demonstration of three-tier polyglot architecture: **C++17** for correctness-critical timing, **Python 3.11 / FastAPI** for orchestration, **TypeScript** for the interface. Each layer stays in its lane.
